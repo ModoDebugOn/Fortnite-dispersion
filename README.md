@@ -3,6 +3,8 @@
 Recreación propia en Unity de la dispersión de las balas en un shooter, inspirada en Fortnite.
 Proyecto en desarrollo.
 
+![Disparos que se desvían, el cono de dispersión visto de lado y la nube de impactos](Docs/demo.gif)
+
 **El modelo y sus números son nuestros**, no son los del juego ni usan datos suyos. Proyecto de divulgación sin
 relación con los autores ni la distribuidora del juego; no incluye ningún recurso oficial.
 
