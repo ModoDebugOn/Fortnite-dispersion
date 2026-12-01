@@ -1,0 +1,8 @@
+{
+    "name": "Spread.Application",
+    "rootNamespace": "Spread.Application",
+    "references": ["Spread.Domain"],
+    "includePlatforms": [],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}
